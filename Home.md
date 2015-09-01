@@ -153,4 +153,4 @@ This analysis is far from exhaustive. Further modeling is required to distill th
 
 Perhaps the key ingredient is the star power of the cast, and adventure films are more likely to entice A-list acting talent. Another possibility is that adventure films are more likely to be adaptations or continuations of already popular franchises, which gives them access to a pre-existing fanbase as well as mainstream name recognition. All of these possibilities will have to be explored in greater depth to draw meaningful insights towards the development of a sophisticated predictive model of gross revenue.   
 
-For now, however, we have a useful preliminary overview of the role that genre plays in the equation. 
+For now, however, we have a useful overview of the role that genre plays in the equation. 
