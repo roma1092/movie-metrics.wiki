@@ -149,6 +149,6 @@ And a plot of the model:
 
 The differences in the regression lines indicate that the relationship between budget and revenue is not consistent across genres. The discrepancies in slope suggest different predicted returns (gross revenue) on investment (production budget) based on genre. For instance, each dollar invested in the production budget of an adventure film yields $0.32 more dollars in gross revenue than it would if invested in a comedy film. 
 
-This analysis is far from exhaustive. Further modeling is required to distill the variables that result in these genre discrepancies. Are adventure movies more profitable solely due to the genre they're selling (i.e. "tentpole" adventure features simply draw bigger crowds than big-budget comedies), or does it have to do with how the budget is allocated? Perhaps the key ingredient is the star power of the cast, and adventure films are more likely to entice big name actors. 
+This analysis is far from exhaustive. Further modeling is required to distill the variables that result in these genre discrepancies. Are adventure movies more profitable solely due to the genre they're selling (i.e. "tentpole" adventure features simply draw bigger crowds than big-budget comedies), or does it have to do with how the budget is allocated? Perhaps the key ingredient is the star power of the cast, and adventure films are more likely to entice A-list acting talent. 
 
 For now, however, we have a useful preliminary overview of the role that genre plays in box office revenue prediction modeling. 
