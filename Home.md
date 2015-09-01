@@ -40,7 +40,7 @@ We performed a simple linear regression of this data as a preliminary examinatio
 </style><table class="tableizer-table">
 <tr class="tableizer-firstrow"><th></th></tr>
 
- <tr><td>budget2</td><td>1.151***</td></tr>
+ <tr><td>budget</td><td>1.151***</td></tr>
 
  <tr><td>Constant</td><td>43,920.200</td></tr>
 
@@ -113,23 +113,23 @@ The next step is to see what happens when the genre variable is thrown into the 
  
  <tr><td>&nbsp;</td></tr>
  <tr><th>Genre:Budget Interaction </th>       <th>Interaction Coefficients</th></tr>
- <tr><td>info.x.genresAdventure:budget2</td><td>0.421***</td></tr>
+ <tr><td>info.x.genresAdventure:budget</td><td>0.421***</td></tr>
 
- <tr><td>info.x.genresAnimation:budget2</td><td>-0.294*</td></tr>
+ <tr><td>info.x.genresAnimation:budget</td><td>-0.294*</td></tr>
  
- <tr><td>info.x.genresBiography:budget2</td><td>0.321</td></tr>
+ <tr><td>info.x.genresBiography:budget</td><td>0.321</td></tr>
 
- <tr><td>info.x.genresComedy:budget2</td><td>0.103</td></tr>
+ <tr><td>info.x.genresComedy:budget</td><td>0.103</td></tr>
 
- <tr><td>info.x.genresCrime:budget2</td><td>-0.106</td></tr>
+ <tr><td>info.x.genresCrime:budget</td><td>-0.106</td></tr>
 
- <tr><td>info.x.genresDocumentary:budget2</td><td>2.943</td></tr>
+ <tr><td>info.x.genresDocumentary:budget</td><td>2.943</td></tr>
 
- <tr><td>info.x.genresDrama:budget2</td><td>-0.233**</td></tr>
+ <tr><td>info.x.genresDrama:budget</td><td>-0.233**</td></tr>
 
- <tr><td>info.x.genresHorror:budget2</td><td>-0.379</td></tr>
+ <tr><td>info.x.genresHorror:budget</td><td>-0.379</td></tr>
 
- <tr><td>info.x.genresThriller:budget2</td><td>0.326</td></tr>
+ <tr><td>info.x.genresThriller:budget</td><td>0.326</td></tr>
 <tr><td>&nbsp;</td></tr>
 <tr><th>Summary</th></tr>
  <tr><td>Constant</td><td>-4,026,556.000</td></tr>
