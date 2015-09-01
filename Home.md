@@ -113,6 +113,7 @@ The next step is to see what happens when the genre variable is thrown into the 
  
  <tr><td>&nbsp;</td></tr>
  <tr><th>Genre:Budget Interaction </th>       <th>Interaction Coefficients</th></tr>
+<tr><td>budget</td><td>1.14*</td></tr>
  <tr><td>info.x.genresAdventure:budget</td><td>0.421***</td></tr>
 
  <tr><td>info.x.genresAnimation:budget</td><td>-0.294*</td></tr>
