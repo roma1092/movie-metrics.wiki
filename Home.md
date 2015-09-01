@@ -147,4 +147,6 @@ And a plot of the model:
 
 ![Regression Plot with Interaction](http://i.imgur.com/jghVIJu.png)
 
-This model strongly suggests that genre meaningfully affects the relationship between budget and gross revenue. This is evident in the discrepancies in slope between different genres. For instance, each dollar invested in the production budget of an adventure film yields $.32 more dollars in gross revenue than it would if invested in a comedy film. 
+The differences in the regression lines indicate that the relationship between budget and revenue is not consistent across genres. The discrepancies in slope suggest different predicted returns (gross revenue) on investment (production budget) based on genre. For instance, each dollar invested in the production budget of an adventure film yields $0.32 more dollars in gross revenue than it would if invested in a comedy film. 
+
+This analysis is far from exhaustive, but it is a useful preliminary overview of the role that genre plays in box office revenue prediction modeling. 
