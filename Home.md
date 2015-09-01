@@ -12,11 +12,11 @@ The following is a scatter plot of the data displaying the gross revenue data as
 
 The eye test suggests a strong positive correlation between budget and genre, as expected.
 
-The following is a box-and-whisker plot of this data subset with the films grouped into genres.
+The following is a box-and-whisker plot of this data subset with the films grouped into genres. Only genres for which we had at least 20 data points (n >= 20) are included in the plot. 
 
 ![Box-and-Whisker Plot](http://i.imgur.com/skTmeZ2.png)
 
-The box plot shows a significant difference in gross revenue variance between the different genres, suggesting that the genre's role in determining revenue should be investigated further. 
+The box plot shows a significant difference in gross revenue variance between the different genres, suggesting that the genre's role in determining revenue should be investigated further.  
 
 ### Preliminary Regression Analysis
 
@@ -59,7 +59,7 @@ And a plot of the linear regression model:
 
 The analysis quantitatively corroborates the positive correlation between budget and gross revenue. 
 
-The next step is to see what happens when the genre variable is thrown into the mix. Is the statistical relationship between budget and revenue consistent across all genres? For this portion of the analysis, we only included genres for which we had at least 20 data points (n >= 20). The following are the results of the interaction regression with budget and genres as the independent variables.
+The next step is to see what happens when the genre variable is thrown into the mix. Is the statistical relationship between budget and revenue consistent across all genres? Again, only genres for which we had at least 20 data points are included. The following are the results of the interaction regression with budget and genres as the independent variables.
 
 <style type="text/css">
 	table.tableizer-table {
