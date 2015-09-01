@@ -112,7 +112,7 @@ The next step is to see what happens when the genre variable is thrown into the 
  <tr><td>info.x.genresThriller</td><td>1,459,966.000</td></tr>
  
  <tr><td>&nbsp;</td></tr>
- <tr><th>Genre:Budget Interaction </th>       <th>Slope Variance</th></tr>
+ <tr><th>Genre:Budget Interaction </th>       <th>Interaction Coefficients</th></tr>
  <tr><td>info.x.genresAdventure:budget2</td><td>0.421***</td></tr>
 
  <tr><td>info.x.genresAnimation:budget2</td><td>-0.294*</td></tr>
