@@ -1,4 +1,4 @@
-# MovieMetrics Results and Analysis
+# Results and Analysis
 
 ### The Shape of the Data
 
