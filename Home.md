@@ -18,7 +18,7 @@ The following is a box-and-whisker plot of this data subset with the films group
 
 The box plot shows a significant difference in gross revenue variance between the different genres, suggesting that the genre's role in determining revenue should be investigated further. 
 
-# Preliminary Regression Analysis
+### Preliminary Regression Analysis
 
 We performed a simple linear regression of this data as a preliminary examination of the relationship between production budget and gross revenue. The following is a summary of the results.
 
