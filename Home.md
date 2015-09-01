@@ -59,7 +59,7 @@ And a plot of the linear regression model:
 
 The analysis quantitatively corroborates the positive correlation between budget and gross revenue. 
 
-The next step is to see what happens when the genre variable is thrown into the mix. Is the statistical relationship between budget and revenue consistent across all genres? Again, only genres for which we had at least 20 data points are included. The following are the results of the interaction regression with budget and genres as the independent variables.
+The next step is to see what happens when the genre variable is thrown into the mix. Is the statistical relationship between budget and revenue consistent across all genres? The following are the results of the interaction regression with budget and genres as the independent variables. Again, only genres for which we had at least 20 data points are included. 
 
 <style type="text/css">
 	table.tableizer-table {
